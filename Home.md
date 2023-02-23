@@ -1,19 +1,19 @@
 ## **Parts:**
-Arduino UNO R3 
+-Arduino UNO R3 
 
-2 SG90 Servo Motors
+-2 SG90 Servo Motors
 
-Lcd with I2C
+-Lcd with I2C
 
-Toggle Switch
+-Toggle Switch
 
-10K Ohm Resistor
+-10K Ohm Resistor
 
-1 uF Capacitor
+-1 uF Capacitor
 
-100 nF Capacitor
+-100 nF Capacitor
 
-5V Voltage Regulator
+-5V Voltage Regulator
 ## **Special Thanks To:**
 Vagelis Chantzis, for their useless box clone, which was used as a model for the Arduino code.
 
