@@ -1,3 +1,5 @@
+Welcome to the Useless Box Wiki. This project will recreate a useless box using servo motors and a switch with the addition of a LCD
+
 ## **Parts:**
 -Arduino UNO R3 
 
