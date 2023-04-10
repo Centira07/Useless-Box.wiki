@@ -2,3 +2,4 @@ This section will be describing the basic connection each part will have to the 
 ## Toggle Switch
 ## Servo Motors
 ## LCD
+## Project Testing
