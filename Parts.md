@@ -13,14 +13,18 @@ The project uses 2 SG90 9 gram Micro servo motors from MMOBIEL.
 
 Cost: 7.49 per motor
 ## Lcd with I2C
-This project uses a HD44780 1602 LCD Display Module with a 5V IIC I2C TWI SPI Series Adapter. All from HiLetgo. This LCD uses 16 columns and 2 rows to display. 
+This project uses a HD44780 1602 LCD Display Module with a 5V IIC I2C TWI SPI Series Adapter all from HiLetgo. This LCD uses 16 columns and 2 rows to display. 
 
 ![](https://m.media-amazon.com/images/I/6153e3mlipL._SX522_.jpg)
 
 Cost: 2 for 9.49
 ## Toggle Switch
+This project uses SPST 2 Pin ON/OFF Toggle Switch. 
 
+![](https://m.media-amazon.com/images/I/71QyqG7DqkL._SX522_.jpg)
+
+Cost: 10 for 7.99
 ## 10K Ohm Resistor
-## 1 uF Capacitor
-## 100 nF Capacitor
-## 5V Voltage Regulator
+
+![](https://m.media-amazon.com/images/I/5131jUXEktL._SX522_.jpg)
+
