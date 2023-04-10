@@ -25,6 +25,6 @@ This project uses SPST 2 Pin ON/OFF Toggle Switch.
 
 Cost: 10 for 7.99
 ## 10K Ohm Resistor
+This project uses a 10K ohm resistor connected to the toggle switch.
 
 ![](https://m.media-amazon.com/images/I/5131jUXEktL._SX522_.jpg)
-
