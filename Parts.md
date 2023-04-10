@@ -1,4 +1,4 @@
-This page is dedicated to the parts that were used to create the project:
+This page is dedicated to the parts that were used to create the project. This will include the cost of the part and a description of what it will do.
 
 -Arduino UNO R3 
 
