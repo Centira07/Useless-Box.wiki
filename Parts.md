@@ -2,6 +2,7 @@ This page is dedicated to the parts that were used to create the project. This w
 
 ## Controller
 This project uses the ELEGOO UNO R3 controller board. The ELEGOO uses the ATmega328 microcontroller and the ATmega16U2 chip. 
+
 ![](https://m.media-amazon.com/images/I/71CBy2kfnNL._SX522_.jpg)
 
 Cost: 16.99
