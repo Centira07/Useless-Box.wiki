@@ -6,3 +6,4 @@ Video: https://youtube.com/shorts/xnWGHY5tXF8?feature=share
 ## LCD
 Video: https://youtube.com/shorts/E848k2JvTCo?feature=share
 ## Project Testing
+Video: https://www.youtube.com/shorts/oEPBjtkSsaY
