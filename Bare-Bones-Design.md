@@ -4,7 +4,7 @@ In the video below the toggle switch is connected to digital pin 6, the yellow L
 
 Video: https://youtube.com/shorts/3jM3AZSkW6E
 ## Servo Motors
-In the video
+In the video below the first servo is attached to digital pin 4 and the second servo is attached to digital pin 5. Both servo motors will go from 0 to 180 degrees and then back to 0 degrees with 1 hundredth of a second between each degree.
 
 Video: https://youtube.com/shorts/xnWGHY5tXF8?feature=share
 ## LCD
