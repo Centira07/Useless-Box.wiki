@@ -8,7 +8,7 @@ In the video below the first servo is attached to digital pin 4 and the second s
 
 Video: https://youtube.com/shorts/xnWGHY5tXF8?feature=share
 ## LCD
-In the video
+In the video below the SCL pin of the I2C is connected to analog pin 5 and the SDA pin is connected to analog pin 4. The LCD is set up to the address 0x27. Once the LCD is initialized the backlight will also be turned on. The LCD will the set the cursor at row 0 and column 0 on the LCD and print "Testing:", then it will set the cursor at row 1 and column 0 and print "I am working".
 
 Video: https://youtube.com/shorts/E848k2JvTCo?feature=share
 ## Project Testing
