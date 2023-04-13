@@ -12,6 +12,6 @@ In the video below the SCL pin of the I2C is connected to analog pin 5 and the S
 
 Video: https://youtube.com/shorts/E848k2JvTCo?feature=share
 ## Project Testing
-In the video
+In the video below the first servo is attached to digital pin 4, the second servo is attached to digital pin 5 and the toggle switch is connected to analog pin 3. When the toggle switch is in a high state the first servo goes from 90 degrees to 180 degrees and then back to 90 degrees with a delay of 1 second. The LCD with then set its cursor to row 1 and column 1 and print "Switch works". When the toggle switch is in a low state the second servo motor will go from 90 to 180 degrees with a hundredth of a second between each degree and then back to 90 degrees. The LCD will then set its cursor to row 0 and column 1 and print "LCD works".
 
 Video: https://www.youtube.com/shorts/oEPBjtkSsaY
