@@ -9,3 +9,9 @@ The parts are measured and placed within an optimal location for each part. The 
 ![IMG-4786](https://github.com/Centira07/Useless-Box/assets/123511269/ad6a993a-830c-40fe-a0bc-409634883253)
 ## Project Testing
 This testing is used to determine the exact angle each servo motor is needed to be at a resting point and to do each function. 
+
+
+https://github.com/Centira07/Useless-Box/assets/123511269/1d562bf5-9f16-40a7-8974-567623028358.MOV
+
+https://github.com/Centira07/Useless-Box/assets/123511269/be4df60d-96f5-4836-b87b-e38ce49a44aa.MOV
+
