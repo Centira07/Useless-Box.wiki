@@ -28,3 +28,8 @@ Cost: 10 for 7.99
 This project uses a 10K ohm resistor connected to the toggle switch.
 
 ![](https://m.media-amazon.com/images/I/5131jUXEktL._SX522_.jpg)
+
+## Box
+The box is made by 3D printing the material and the hinges as well
+
+![IMG-4809](https://github.com/Centira07/Useless-Box/assets/123511269/86631103-aa5a-4810-a394-1c37fb4cd7c9)
